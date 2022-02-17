@@ -22,3 +22,13 @@ poolConfig.setMaxIdle(maxIdle);  // maximum idle connections
 
 Take into account that `JedisPool` inherits commons-pool [BaseObjectPoolConfig](https://commons.apache.org/proper/commons-pool/api-2.3/org/apache/commons/pool2/impl/BaseObjectPoolConfig.html) which has a lot of configuration parameters. 
 We've set some defined ones which suit most of the cases. In case, you experience [issues](https://github.com/xetorthio/jedis/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+JedisPool) tuning these parameters may help.
+
+## How to configure the buffer size of socket(s)
+
+The buffer size of all Jedis sockets in an application can be configured through system property.
+
+Buffer size of input stream can be configured by setting `jedis.bufferSize.input` or `jedis.bufferSize` system property.  
+Buffer size of output stream can be configured by setting `jedis.bufferSize.output` or `jedis.bufferSize` system property.  
+If you want to set the buffer size of both input and output stream to same value, you can just set `jedis.bufferSize`.
+
+Note: This feature is available since Jedis 4.2.0.
