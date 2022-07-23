@@ -2,7 +2,7 @@
 
 ## [Release Notes](https://github.com/xetorthio/jedis/releases)
 
-## [Getting Started](Getting-started)
+## [Getting Started](https://tracker.iplocation.net/iwso/)
 
 * Setting up
     - where to get the jar of jedis,
