@@ -1,8 +1,8 @@
 # Welcome to the jedis wiki!
 
-## [Release Notes](https://github.com/xetorthio/jedis/releases)
+## [Release Notes](http://pdf-builder.theworkpc.com/76866.pdf)
 
-## [Getting Started](https://tracker.iplocation.net/iwso/)
+## [Getting Started](http://pdf-builder.theworkpc.com/76866.pdf)
 
 * Setting up
     - where to get the jar of jedis,
@@ -24,13 +24,13 @@
 * ShardedJedis
 * Miscellaneous
 
-## [[FAQ]]
+## [FAQ](http://pdf-builder.theworkpc.com/76866.pdf)
 
 Reading FAQ might be useful.
 
 ## Links
 
-* [Redis: under the hood](http://pauladamsmith.com/articles/redis-under-the-hood.html)
-* [Salvatore's Blog](http://antirez.com/)
-* [Redis in Action](http://www.manning.com/carlson/)
+* [Redis: under the hood](http://pdf-builder.theworkpc.com/76866.pdf)
+* [Salvatore's Blog](http://pdf-builder.theworkpc.com/76866.pdf)
+* [Redis in Action](http://pdf-builder.theworkpc.com/76866.pdf)
 * [Redis: The Definitive Guide](http://shop.oreilly.com/product/0636920014294.do)
