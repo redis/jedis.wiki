@@ -32,3 +32,11 @@ Buffer size of output stream can be configured by setting `jedis.bufferSize.outp
 If you want to set the buffer size of both input and output stream to same value, you can just set `jedis.bufferSize`.
 
 Note: This feature is available since Jedis 4.2.0.
+
+## How to avoid cluster initialization error
+
+As of Jedis 4.0.0, a `JedisClusterOperationException` is raised with the message `Could not initialize cluster slots cache.` when the cluster initialization process fails. 
+
+Should you would want to avoid this error (for example, creating `JedisConnectionFactory` to an unavailable cluster for a spring-data-redis `Bean`), set the system property `jedis.cluster.initNoError` to any value.  
+In the console, add the option `-Djedis.cluster.initNoError`.
+In an application, `System.setProperty("jedis.cluster.initNoError", "");` can be set before creating any cluster object.
