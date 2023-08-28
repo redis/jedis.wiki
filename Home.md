@@ -2,6 +2,8 @@
 
 ## [[Release Notes|ReleaseNotes]]
 
+This page is deprecated. Please use the official GitHub release section of this project.
+
 ## [[Getting Started|Getting started]]
 
 * Setting up
@@ -21,7 +23,7 @@
 * Transactions
 * Pipelining
 * Publish/Subscribe
-* ShardedJedis
+* <strike>ShardedJedis</strike>
 * Miscellaneous
 
 ## [[FAQ]]
