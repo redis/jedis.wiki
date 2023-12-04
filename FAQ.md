@@ -40,3 +40,5 @@ As of Jedis 4.0.0, a `JedisClusterOperationException` is raised with the message
 Should you would want to avoid this error (for example, creating `JedisConnectionFactory` to an unavailable cluster for a spring-data-redis `Bean`), set the system property `jedis.cluster.initNoError` to any value.  
 In the console, add the option `-Djedis.cluster.initNoError`.
 In an application, `System.setProperty("jedis.cluster.initNoError", "");` can be set before creating any cluster object.
+
+Note: This feature is available since Jedis 4.4.2.
